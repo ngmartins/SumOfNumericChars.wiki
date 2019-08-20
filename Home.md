@@ -4,6 +4,8 @@
 2. Download the jar file named 'sumCharVals-1.0-SNAPSHOT-jar-with-dependencies.jar'
 3. Enter in the directory where the .jar is located and run: `java -jar sumCharVals-1.0-SNAPSHOT-jar-with-dependencies.jar stringX stringY`, where stringX and stringY are the arguments to be passed to the code. You can pass as many argument as you wish.
 
+### If you want to do all the process because it is so cool and you are familiarized with git, please keep reading.
+
 
 ## To compile and run this project please make sure you have:
 * JDK 8 or above - ([you can found it here](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)).
