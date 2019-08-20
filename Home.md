@@ -4,7 +4,7 @@
 * Apache Maven 3.5.2 or above - ([you can found it here](https://maven.apache.org/)).
 
 ## To run this project please follow these steps:
-1. Clone this Repository: ``.
+1. Clone this Repository: `https://github.com/ngmartins/SumOfNumericChars.git`.
 
 2. Inside the Repo directory run the command: `mvn clean compile assembly:single`.
 This command will run the implemented unit tests and compile the project generating an executable jar. 
