@@ -1,7 +1,7 @@
 #  SumOfNumericChars by ngmartins
 ### You are not familiarized with git. You don´t want to download all the source code. You do not interested in compile the code. You just want to test it:
 1. Install a java 8 or above - ([you can found it here](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)).
-2. Download the jar file named 'sumCharVals-1.0-SNAPSHOT-jar-with-dependencies.jar'. you can find it [here](https://github.com/ngmartins/SumOfNumericChars/raw/master/sumCharVals-1.0-SNAPSHOT-jar-with-dependencies.jar)
+2. Download the jar file named 'sumCharVals-1.0-SNAPSHOT-jar-with-dependencies.jar'. You can find it [here](https://github.com/ngmartins/SumOfNumericChars/raw/master/sumCharVals-1.0-SNAPSHOT-jar-with-dependencies.jar)
 3. Enter in the directory where the .jar is located and run: `java -jar sumCharVals-1.0-SNAPSHOT-jar-with-dependencies.jar stringX stringY`, where stringX and stringY are the arguments to be passed to the code. You can pass as many argument as you wish.
 
 ### If you want to do all the process because it is so cool and you are familiarized with git, please keep reading.
